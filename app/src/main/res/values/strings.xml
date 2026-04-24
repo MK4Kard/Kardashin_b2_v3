@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Расчет стоимости квартиры</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="registration">Регистрация</string>
+    <string name="login">Логин</string>
+    <string name="password">Пароль</string>
+    <string name="enterText">Введите ваш логин и пароль</string>
+    <string name="enterBtn">Войти</string>
+    <string name="squareText">Расчет площади</string>
+    <string name="calculate">Рассчитать</string>
+    <string name="enterCount">Введите количество метров</string>
+    <string name="result">результат</string>
+    <string-array name="comn">
+        <item>1-о комнатная квартира</item>
+        <item>2-х комнатная квартира</item>
+        <item>3-х комнатная квартира</item>
+        <item>Студия</item>
+    </string-array>
+
+</resources>
